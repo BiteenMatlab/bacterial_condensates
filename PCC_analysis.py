@@ -19,7 +19,7 @@ import pandas as pd
 import tifffile
 
 # ------------------------------------------------------------------
-FOLDER = r"E:\Corrections_Nature_Commun\PCC_analysis\tmRNA\tmRNA_PCC"   # folder with the images and masks
+FOLDER = r"path\to\folder"   # folder with the images and masks
 # ------------------------------------------------------------------
 
 
