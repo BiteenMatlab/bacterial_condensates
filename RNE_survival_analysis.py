@@ -21,8 +21,8 @@ import numpy as np
 import pandas as pd
 
 # ------------------------------------------------------------------
-FOLDER = r"E:\Corrections_Nature_Commun\Foci_Lifespan_Analysis\CCCP"   # folder with the track CSV files
-FRAME_TIME_S = 30                    # only used for files with no t column
+FOLDER = r"path/to/folder"   # folder with the track CSV files
+FRAME_TIME_S = x                    # only used for files with no t column
 # ------------------------------------------------------------------
 
 MIN_FRAMES = 3
